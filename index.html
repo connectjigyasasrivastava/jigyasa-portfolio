@@ -197,7 +197,7 @@
 <section id="hero">
   <canvas id="particles"></canvas>
   <div class="hero-content">
-    <div class="hero-eyebrow"><span></span> Open to SDE Internships &amp; Full-time Roles · JIIT Noida '28</div>
+    <div class="hero-eyebrow"><span></span> Open to SDE Internships &amp; Full-time Roles · JIIT Noida B.Tech CSE '28</div>
     <h1 class="hero-name">Jigyasa<br><span>Srivastava</span></h1>
     <div class="hero-role"><span style="color:var(--muted)">I'm a</span><span class="typewriter" id="typewriter"></span></div>
     <p class="hero-desc">Pre-final year CS student at JIIT Noida building distributed backend systems that handle production-scale load — Kafka-style message queues, rate limiters, custom TCP wire protocols, consensus, and cloud-native infrastructure on AWS.</p>
@@ -206,16 +206,23 @@
       <a href="mailto:connectjigyasasrivastava@gmail.com" class="btn-secondary">Get In Touch</a>
     </div>
     <div class="genai-banner reveal">
-      <div class="genai-banner-icon">🛰️</div>
+      <div class="genai-banner-icon">1️⃣</div>
       <div>
-        <div class="genai-banner-title">Currently: Def-Space Tech Intern @ BSERC</div>
-        <div class="genai-banner-text">Co-developing satellite-ground link security over HMAC-authenticated TCP framing, token-bucket rate limiting against uplink DoS, and tamper-evident audit logging with fault-tolerant delivery.</div>
+        <div class="genai-banner-title">Currently: Trainee @ Amazon ML Summer School</div>
+        <div class="genai-banner-text">Selected within 3,000 from a 134K national-level pool. Engaged with curriculum spanning model training, evaluation, and deployment considerations.</div>
+      </div>
+    </div>
+    <div class="genai-banner reveal" style="margin-top:0.75rem">
+      <div class="genai-banner-icon">2️⃣</div>
+      <div>
+        <div class="genai-banner-title">Currently: Def-Space Tech Summer Intern @ BSERC</div>
+        <div class="genai-banner-text">Building a secure distributed messaging framework for satellite–ground-station communication — custom TCP protocol, token-bucket rate limiting, JWT authentication with replay protection, and a tamper-evident PostgreSQL audit log.</div>
       </div>
     </div>
     <div class="hero-stats">
       <div><div class="hero-stat-num">30K</div><div class="hero-stat-label">msgs/sec Quorum</div></div>
       <div><div class="hero-stat-num">10K</div><div class="hero-stat-label">req/sec Throttle</div></div>
-      <div><div class="hero-stat-num">500+</div><div class="hero-stat-label">DSA on LeetCode</div></div>
+      <div><div class="hero-stat-num">500+</div><div class="hero-stat-label">DSA · LeetCode &amp; Codeforces</div></div>
       <div><div class="hero-stat-num">&lt;40ms</div><div class="hero-stat-label">p99 latency</div></div>
     </div>
   </div>
@@ -231,7 +238,7 @@
     <div class="stat-card reveal"><div class="stat-num" data-target="30000" data-suffix="/">0</div><div class="stat-label">Messages per Second</div><div class="stat-sub">Quorum · 3-node AWS EC2</div></div>
     <div class="stat-card reveal"><div class="stat-num" data-target="10000" data-suffix="/">0</div><div class="stat-label">Requests per Second</div><div class="stat-sub">Throttle · load-tested</div></div>
     <div class="stat-card reveal"><div class="stat-num" data-target="40" data-suffix="ms">0</div><div class="stat-label">P99 Latency</div><div class="stat-sub">Sub-40ms · Throttle</div></div>
-    <div class="stat-card reveal"><div class="stat-num" data-target="500" data-suffix="+">0</div><div class="stat-label">DSA Problems</div><div class="stat-sub">LeetCode · C++</div></div>
+    <div class="stat-card reveal"><div class="stat-num" data-target="500" data-suffix="+">0</div><div class="stat-label">DSA Problems</div><div class="stat-sub">LeetCode &amp; Codeforces · C++</div></div>
     <div class="stat-card reveal"><div class="stat-num" data-target="100" data-suffix="+">0</div><div class="stat-label">SQL Problems</div><div class="stat-sub">LeetCode &amp; Codeforces</div></div>
     <div class="stat-card reveal"><div class="stat-num" data-target="50" data-suffix="+">0</div><div class="stat-label">Tests Written</div><div class="stat-sub">Quorum · unit &amp; integration</div></div>
   </div>
@@ -245,7 +252,7 @@
     <div class="project-card reveal">
       <div class="project-top">
         <div class="project-icon">⚡</div>
-        <div class="project-links"><a href="https://github.com/connectjigyasasrivastava" class="project-link" target="_blank">GitHub ↗</a></div>
+        <div class="project-links"><a href="https://github.com/connectjigyasasrivastava/Quorum" class="project-link" target="_blank">GitHub ↗</a></div>
       </div>
       <div class="project-name">Quorum</div>
       <div class="project-desc">A distributed, log-based message queue (Kafka-style) with topics, partitions, offset tracking, and a durable write-ahead log surviving crashes. Implemented leader-based replication and Raft-style leader election with quorum-based commit for automatic failover, over a custom length-prefixed TCP wire protocol. Instrumented with metrics and structured logging for throughput, replication lag, and node health.</div>
@@ -255,12 +262,32 @@
     <div class="project-card reveal">
       <div class="project-top">
         <div class="project-icon">🛡</div>
-        <div class="project-links"><a href="https://github.com/connectjigyasasrivastava" class="project-link" target="_blank">GitHub ↗</a></div>
+        <div class="project-links"><a href="https://github.com/connectjigyasasrivastava/Throttle" class="project-link" target="_blank">GitHub ↗</a></div>
       </div>
       <div class="project-name">Throttle</div>
       <div class="project-desc">A distributed rate limiter service implementing token bucket, sliding window log, and sliding window counter algorithms from scratch. Shared state backed by Redis for consistent limiting across horizontally scaled instances, deployed on full AWS architecture (ALB, Auto Scaling, ElastiCache). Added Resilience4j circuit breaking with local-fallback limiting for graceful degradation when Redis is unreachable.</div>
       <div class="project-metrics"><span class="metric">~10K req/sec</span><span class="metric">&lt;40ms P99</span><span class="metric">Circuit breaking</span></div>
       <div class="project-tags"><span class="tag">Java 21</span><span class="tag">Spring Boot</span><span class="tag">Redis</span><span class="tag">AWS ALB</span><span class="tag">ElastiCache</span><span class="tag">k6</span></div>
+    </div>
+    <div class="project-card reveal">
+      <div class="project-top">
+        <div class="project-icon">🌫️</div>
+        <div class="project-links"><a href="https://github.com/connectjigyasasrivastava/BreatheWise" class="project-link" target="_blank">GitHub ↗</a></div>
+      </div>
+      <div class="project-name">BreatheWise</div>
+      <div class="project-desc">An LSTM + self-attention time-series forecaster predicting Air Quality Index across 15 Indian cities, cutting forecast error to 8.3% MAPE versus a 14.1% baseline. Served through a FastAPI backend with a React frontend for interactive city-level forecasts.</div>
+      <div class="project-metrics"><span class="metric">8.3% MAPE</span><span class="metric">15 cities</span><span class="metric">LSTM + Attention</span></div>
+      <div class="project-tags"><span class="tag">PyTorch</span><span class="tag">LSTM</span><span class="tag">Self-Attention</span><span class="tag">FastAPI</span><span class="tag">React</span></div>
+    </div>
+    <div class="project-card reveal">
+      <div class="project-top">
+        <div class="project-icon">💊</div>
+        <div class="project-links"><a href="https://github.com/connectjigyasasrivastava/rxguard-ai" class="project-link" target="_blank">GitHub ↗</a></div>
+      </div>
+      <div class="project-name">RxGuardAI</div>
+      <div class="project-desc">A 5-class drug-drug interaction severity classifier trained on 100,000+ drug pairs using a self-attention architecture in PyTorch. Tracked experiments and tuned hyperparameters with MLflow and Optuna, then packaged the model behind a Dockerized FastAPI service.</div>
+      <div class="project-metrics"><span class="metric">100K+ drug pairs</span><span class="metric">5-class classifier</span><span class="metric">Dockerized</span></div>
+      <div class="project-tags"><span class="tag">PyTorch</span><span class="tag">Self-Attention</span><span class="tag">MLflow</span><span class="tag">Optuna</span><span class="tag">FastAPI</span><span class="tag">Docker</span></div>
     </div>
   </div>
 </section>
@@ -270,6 +297,32 @@
   <h2 class="section-title reveal">Where I've <span>built</span></h2>
   <p class="section-sub reveal">Internships, open source, and community leadership.</p>
   <div class="timeline">
+
+    <div class="timeline-item">
+      <div class="timeline-dot"></div>
+      <div class="timeline-card">
+        <div class="timeline-header"><div class="timeline-role">Trainee</div><div class="timeline-date">Jul 2026 – Present</div></div>
+        <div class="timeline-org">Amazon ML Summer School</div>
+        <ul class="timeline-points">
+          <li>Selected within the top 3,000 of a 134,000+ national applicant pool after a two-round DSA + MCQ screening</li>
+          <li>Engaged with curriculum spanning model training, evaluation, and production deployment considerations</li>
+        </ul>
+        <div class="timeline-stack"><span class="tag">Machine Learning</span><span class="tag">Model Deployment</span><span class="tag">Evaluation</span></div>
+      </div>
+    </div>
+
+    <div class="timeline-item">
+      <div class="timeline-dot"></div>
+      <div class="timeline-card">
+        <div class="timeline-header"><div class="timeline-role">Scholar</div><div class="timeline-date">Jul 2026 – Present</div></div>
+        <div class="timeline-org">SheFi · Brooklyn, New York (Remote)</div>
+        <ul class="timeline-points">
+          <li>Selected for SheFi Season 17 Cohort, sponsored by Solana and Phantom, from a competitive global applicant pool</li>
+          <li>Full scholarship covering a crypto, DeFi, and AI curriculum</li>
+        </ul>
+        <div class="timeline-stack"><span class="tag">Blockchain</span><span class="tag">DeFi</span><span class="tag">Solana</span></div>
+      </div>
+    </div>
 
     <div class="timeline-item">
       <div class="timeline-dot"></div>
@@ -325,7 +378,6 @@
         <div class="timeline-header"><div class="timeline-role">B.Tech, Computer Science &amp; Engineering</div><div class="timeline-date">2024 – 2028</div></div>
         <div class="timeline-org">Jaypee Institute of Information Technology (JIIT) · Noida, UP</div>
         <ul class="timeline-points">
-          <li>CGPA: 8.42</li>
           <li>Coursework: DSA, Design &amp; Analysis of Algorithms, Operating Systems, DBMS, Computer Networks, OOP, Software Engineering, Computer Organization &amp; Architecture, Theory of Computation</li>
         </ul>
       </div>
@@ -386,6 +438,12 @@
       </div>
     </div>
     <div class="skill-group reveal">
+      <div class="skill-group-title">Machine Learning</div>
+      <div class="skill-pills">
+        <span class="skill-pill">PyTorch</span><span class="skill-pill">Self-Attention</span><span class="skill-pill">LSTM</span><span class="skill-pill">MLflow</span><span class="skill-pill">Optuna</span><span class="skill-pill">FastAPI</span><span class="skill-pill">Model Evaluation</span>
+      </div>
+    </div>
+    <div class="skill-group reveal">
       <div class="skill-group-title">Core CS</div>
       <div class="skill-pills">
         <span class="skill-pill">Data Structures &amp; Algorithms</span><span class="skill-pill">System Design</span><span class="skill-pill">Distributed Systems</span><span class="skill-pill">Operating Systems</span><span class="skill-pill">DBMS</span><span class="skill-pill">Computer Networks</span><span class="skill-pill">OOP</span>
@@ -398,10 +456,11 @@
   <div class="section-label reveal">Achievements &amp; Coding Profiles</div>
   <h2 class="section-title reveal">Solving problems <span>daily</span></h2>
   <div class="cp-grid">
-    <div class="cp-card reveal"><div class="cp-num">500+</div><div class="cp-label">DSA Problems in C++</div><div class="cp-platform">LeetCode</div></div>
+    <div class="cp-card reveal"><div class="cp-num">500+</div><div class="cp-label">DSA Problems in C++</div><div class="cp-platform">LeetCode &amp; Codeforces</div></div>
     <div class="cp-card reveal"><div class="cp-num">100+</div><div class="cp-label">SQL Problems</div><div class="cp-platform">LeetCode &amp; Codeforces</div></div>
     <div class="cp-card reveal"><div class="cp-num">'26</div><div class="cp-label">SheFi Scholar</div><div class="cp-platform">Selected 2026</div></div>
-    <div class="cp-card reveal"><div class="cp-num">★</div><div class="cp-label">Amazon ML Summer School '26</div><div class="cp-platform">Final-round candidate</div></div>
+    <div class="cp-card reveal"><div class="cp-num">★</div><div class="cp-label">Amazon ML Summer School '26</div><div class="cp-platform">Selected · Top 3,000/134K</div></div>
+    <div class="cp-card reveal"><div class="cp-num">1530</div><div class="cp-label">Peak Contest Rating</div><div class="cp-platform">LeetCode</div></div>
     <div class="cp-card reveal"><div class="cp-num">⚡</div><div class="cp-label">GSSoC Power Contributor</div><div class="cp-platform">2026</div></div>
     <div class="cp-card reveal"><div class="cp-num">🥇</div><div class="cp-label">Won HacktheFuture 2025</div><div class="cp-platform">Built SankalpAlert</div></div>
     <div class="cp-card reveal"><div class="cp-num">🥈</div><div class="cp-label">1st Runner-Up · InnovateXBharat '26</div><div class="cp-platform">Built JeevanQueue</div></div>
@@ -416,12 +475,14 @@
     <div class="cert-card reveal"><div class="cert-icon">🔶</div><div><div class="cert-name">AWS Certified Solutions Architect – Associate</div><div class="cert-issuer">Amazon Web Services · In Progress</div></div></div>
     <div class="cert-card reveal"><div class="cert-icon">💼</div><div><div class="cert-name">Software Engineering Job Simulation</div><div class="cert-issuer">JPMorgan Chase &amp; Co. (Forage)</div></div></div>
     <div class="cert-card reveal"><div class="cert-icon">🏦</div><div><div class="cert-name">Software Engineering Job Simulation</div><div class="cert-issuer">Goldman Sachs (Forage)</div></div></div>
+    <div class="cert-card reveal"><div class="cert-icon">🌱</div><div><div class="cert-name">Pragati: Path to Future — Cohort 9</div><div class="cert-issuer">Infosys Springboard</div></div></div>
+    <div class="cert-card reveal"><div class="cert-icon">✨</div><div><div class="cert-name">100K Milestone Honor — Generative AI Community</div><div class="cert-issuer">Google Gemini</div></div></div>
   </div>
   <div class="genai-banner reveal" style="margin-top:2rem">
     <div class="genai-banner-icon">🎓</div>
     <div>
       <div class="genai-banner-title">Positions of Responsibility</div>
-      <div class="genai-banner-text">Community Coordinator, Google Developer Groups · Volunteer, IEEE Student Chapter (JIIT) · Campus Ambassador, International MUN.</div>
+      <div class="genai-banner-text">Training &amp; Placement Coordinator, JIIT · Community Coordinator, Google Developer Groups · Volunteer, IEEE Student Chapter (JIIT) · Campus Ambassador, International MUN.</div>
     </div>
   </div>
 </section>
@@ -440,7 +501,7 @@
 </section>
 
 <footer>
-  <p>Built by <span>Jigyasa Srivastava</span> · JIIT Noida '28 · CGPA 8.42 · Open to SDE Roles</p>
+  <p>Built by <span>Jigyasa Srivastava</span> · JIIT Noida '28 · Open to SDE Roles</p>
 </footer>
 
 <script>
@@ -472,7 +533,7 @@ function drawP(){
   requestAnimationFrame(drawP);
 }drawP();
 
-const roles=['Software Engineer','Backend Engineer','Distributed Systems Engineer','Data Engineer','Open Source Contributor'];
+const roles=['Software Engineer','Backend Engineer','Data Engineer','AIML Engineer','Full Stack Engineer','Distributed Systems Engineer'];
 let ri=0,ci=0,del=false;
 const tw=document.getElementById('typewriter');
 function type(){
