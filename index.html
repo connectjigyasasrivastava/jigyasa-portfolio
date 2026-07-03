@@ -161,6 +161,9 @@
   footer{border-top:1px solid var(--border);padding:2rem;text-align:center;color:var(--muted);font-size:0.8rem}
   footer span{color:var(--blue-light)}
 
+  .email-toast{position:fixed;bottom:2rem;left:50%;transform:translateX(-50%) translateY(20px);background:var(--blue);color:#fff;padding:0.7rem 1.4rem;border-radius:8px;font-size:0.85rem;font-weight:600;box-shadow:0 8px 24px rgba(0,0,0,0.25);z-index:999;opacity:0;pointer-events:none;transition:opacity 0.25s,transform 0.25s}
+  .email-toast.show{opacity:1;transform:translateX(-50%) translateY(0)}
+
   .reveal{opacity:0;transform:translateY(24px);transition:opacity 0.6s,transform 0.6s}
   .reveal.visible{opacity:1;transform:translateY(0)}
 
@@ -187,7 +190,7 @@
   </ul>
   <div class="nav-right">
     <button class="theme-toggle" id="themeToggle" onclick="toggleTheme()" aria-label="Toggle theme">🌙 Dark</button>
-    <a href="mailto:connectjigyasasrivastava@gmail.com" class="nav-cta">Hire Me</a>
+    <a href="mailto:connectjigyasasrivastava@gmail.com" class="nav-cta" onclick="copyEmailFallback(event)">Hire Me</a>
   </div>
   <div class="hamburger" id="hamburger" onclick="toggleNav()" aria-label="Menu">
     <span></span><span></span><span></span>
@@ -203,7 +206,7 @@
     <p class="hero-desc">Pre-final year CS student at JIIT Noida building distributed backend systems that handle production-scale load — Kafka-style message queues, rate limiters, custom TCP wire protocols, consensus, and cloud-native infrastructure on AWS.</p>
     <div class="hero-btns">
       <a href="#projects" class="btn-primary">View My Work</a>
-      <a href="mailto:connectjigyasasrivastava@gmail.com" class="btn-secondary">Get In Touch</a>
+      <a href="mailto:connectjigyasasrivastava@gmail.com" class="btn-secondary" onclick="copyEmailFallback(event)">Get In Touch</a>
     </div>
     <div class="genai-banner reveal">
       <div class="genai-banner-icon">1️⃣</div>
@@ -493,18 +496,32 @@
     <h2 class="section-title" style="text-align:center">Open to <span>opportunities</span></h2>
     <p style="color:var(--muted);font-size:0.95rem;max-width:420px;margin:0 auto">SDE internships and full-time roles at product-based companies. Let's build something great.</p>
     <div class="contact-links">
-      <a href="mailto:connectjigyasasrivastava@gmail.com" class="contact-link">✉ Email</a>
-      <a href="https://linkedin.com/in/jigyasasrivastava-9b6125377" class="contact-link" target="_blank">in LinkedIn</a>
+      <a href="mailto:connectjigyasasrivastava@gmail.com" class="contact-link" onclick="copyEmailFallback(event)">✉ Email</a>
+      <a href="https://www.linkedin.com/in/jigyasa-srivastava-9b6125377" class="contact-link" target="_blank">in LinkedIn</a>
       <a href="https://github.com/connectjigyasasrivastava" class="contact-link" target="_blank">⌥ GitHub</a>
     </div>
   </div>
 </section>
+
+<div id="emailToast" class="email-toast">✓ Email copied — connectjigyasasrivastava@gmail.com</div>
 
 <footer>
   <p>Built by <span>Jigyasa Srivastava</span> · JIIT Noida '28 · Open to SDE Roles</p>
 </footer>
 
 <script>
+function copyEmailFallback(e){
+  const email='connectjigyasasrivastava@gmail.com';
+  if(navigator.clipboard&&navigator.clipboard.writeText){
+    navigator.clipboard.writeText(email).catch(()=>{});
+  }
+  const toast=document.getElementById('emailToast');
+  toast.classList.add('show');
+  clearTimeout(window._emailToastTimer);
+  window._emailToastTimer=setTimeout(()=>toast.classList.remove('show'),2600);
+  // let the mailto: href still attempt to open the user's mail client
+}
+
 function toggleTheme(){
   const html=document.documentElement,btn=document.getElementById('themeToggle');
   if(html.dataset.theme==='light'){html.dataset.theme='dark';btn.textContent='☀ Light';}
