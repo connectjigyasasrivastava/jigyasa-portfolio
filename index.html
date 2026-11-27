@@ -245,7 +245,7 @@ const ticks=['Java','Spring Boot','React','TypeScript','PostgreSQL','Redis','Apa
 const th=ticks.map(t=>`<div class="ticker-item"><span class="dot">◆</span><strong>${t}</strong></div>`).join('');
 document.getElementById('ticker').innerHTML=th+th;
 
-const roles=['Software Engineer','Backend Engineer','Full Stack Developer'];
+const roles=['Software Engineer','Backend Engineer','Full Stack Developer','Data Engineer','AI/GenAI Engineer'];
 let ri=0,ci=0,del=false;const tw=document.getElementById('typewriter');
 function type(){const w=roles[ri];
 if(!del){tw.textContent=w.slice(0,++ci);if(ci===w.length){del=true;setTimeout(type,1800);return}}
